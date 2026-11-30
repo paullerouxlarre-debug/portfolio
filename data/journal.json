@@ -1,6 +1,47 @@
 {
- "generated": "2026-11-26T07:31:33Z",
+ "generated": "2026-11-30T08:19:30Z",
  "projects": {
+  "rythme": {
+   "last": "2026-11-29",
+   "entries": [
+    {
+     "date": "2026-11-29",
+     "text": "Cerveau : journal Planning v7",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/436952e6efa63a5e0ad54f9dcf9a0488713b0a71",
+     "source": "github"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "Planning v7 : Miroir de la journée et calendrier continu depuis la semaine en cours",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/9240d8d2a960714e29b729f909347b3bf2bb62d9",
+     "source": "github"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "Cerveau : journal bandeau et planning",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/1b7e3e2f22ba41500d821795c1df2a5399dbeebc",
+     "source": "github"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "Cerveau : journal bandeau et planning",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/5ec5b8620d7fde1913839d58ca5bb1119f1b315a",
+     "source": "github"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "Cerveau : journal import Revolut",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/3ca67cf857a695bd87a9d398e18ed568f131f72d",
+     "source": "github"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "Placements : import du relevé personnalisé Revolut (PDF), lu dans le téléphone",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/a9efd5028fbfcacdf66a3fd60f18f1a96fdaea3b",
+     "source": "github"
+    }
+   ]
+  },
   "cartonnages-larre": {
    "last": "2026-11-26",
    "entries": [
@@ -284,47 +325,6 @@
     }
    ]
   },
-  "rythme": {
-   "last": "2026-11-05",
-   "entries": [
-    {
-     "date": "2026-11-05",
-     "text": "Journal : course isolée",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/aa98420ef4c5af939adf623fde975460237192b7",
-     "source": "github"
-    },
-    {
-     "date": "2026-11-05",
-     "text": "Pas : la course est isolée dans les pas Santé au lieu d'être ajoutée",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/3289fe1bd02718d7e31483098c8a6fbb4b334dae",
-     "source": "github"
-    },
-    {
-     "date": "2026-11-05",
-     "text": "Journal : pas et stats",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/94efd14feb9d5bb5c9b790a71747124b4b902468",
-     "source": "github"
-    },
-    {
-     "date": "2026-11-05",
-     "text": "Pas : stats détaillées, pas des courses ajoutés, graphiques sans chevauchement",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/33bc6fa386c2fefc5dd3da6c57f0729a28630f59",
-     "source": "github"
-    },
-    {
-     "date": "2026-11-05",
-     "text": "Cerveau : journal planning",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/13213e5146f598d823d05b7032f0ddb36475aac0",
-     "source": "github"
-    },
-    {
-     "date": "2026-11-05",
-     "text": "Planning façon Outlook : plage de jours, saisie rapide, raccourcis, modification, balayage",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/658db1251d62a4ce84f288e2b9632a5b81235ed3",
-     "source": "github"
-    }
-   ]
-  },
   "palier": {
    "last": "2026-11-04",
    "entries": [
@@ -337,6 +337,14 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-11-29",
+   "id": "rythme",
+   "text": "Cerveau : journal Planning v7",
+   "url": "https://github.com/paullerouxlarre-debug/rythme/commit/436952e6efa63a5e0ad54f9dcf9a0488713b0a71",
+   "source": "github",
+   "more": 13
+  },
   {
    "date": "2026-11-26",
    "id": "cartonnages-larre",
@@ -484,14 +492,6 @@
    "id": "palier",
    "text": "Dossier de lancement et prototype jouable de l'app",
    "source": "journal"
-  },
-  {
-   "date": "2026-11-03",
-   "id": "rythme",
-   "text": "Cerveau : journal exercices",
-   "url": "https://github.com/paullerouxlarre-debug/rythme/commit/c897c2cc14f5da86aea8e0386530db407b47acca",
-   "source": "github",
-   "more": 19
   }
  ]
 }
