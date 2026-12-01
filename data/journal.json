@@ -1,43 +1,43 @@
 {
- "generated": "2026-11-30T08:19:30Z",
+ "generated": "2026-12-01T02:00:48Z",
  "projects": {
   "rythme": {
-   "last": "2026-11-29",
+   "last": "2026-11-30",
    "entries": [
     {
-     "date": "2026-11-29",
-     "text": "Cerveau : journal Planning v7",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/436952e6efa63a5e0ad54f9dcf9a0488713b0a71",
+     "date": "2026-11-30",
+     "text": "Cerveau : journal du confort iPhone",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/af5830214567cf2b5857605e331a53529d5c3b9b",
      "source": "github"
     },
     {
-     "date": "2026-11-29",
-     "text": "Planning v7 : Miroir de la journée et calendrier continu depuis la semaine en cours",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/9240d8d2a960714e29b729f909347b3bf2bb62d9",
+     "date": "2026-11-30",
+     "text": "Confort iPhone : clavier, appui long, champs, Three.js en local",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/bf7fe00872d8340904725e1f4cf37d74f2e69d6c",
      "source": "github"
     },
     {
-     "date": "2026-11-29",
-     "text": "Cerveau : journal bandeau et planning",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/1b7e3e2f22ba41500d821795c1df2a5399dbeebc",
+     "date": "2026-11-30",
+     "text": "Test de l'iPhone intégré, 3D plus économe, corrections du soir",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/40b524ff29eef46d3a2096d9290cda2f8c7b5e3e",
      "source": "github"
     },
     {
-     "date": "2026-11-29",
-     "text": "Cerveau : journal bandeau et planning",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/5ec5b8620d7fde1913839d58ca5bb1119f1b315a",
+     "date": "2026-11-30",
+     "text": "Rangement : barre fixe, sections claires, accueil avec infos utiles",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/3ad51a7552cf7b561218fa7e07b68f10996719cb",
      "source": "github"
     },
     {
-     "date": "2026-11-29",
-     "text": "Cerveau : journal import Revolut",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/3ca67cf857a695bd87a9d398e18ed568f131f72d",
+     "date": "2026-11-30",
+     "text": "Interface 3D branchée sur les vraies données de l'app",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/109b86e646efca681dbaaa2f17b0c6892da153a6",
      "source": "github"
     },
     {
-     "date": "2026-11-29",
-     "text": "Placements : import du relevé personnalisé Revolut (PDF), lu dans le téléphone",
-     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/a9efd5028fbfcacdf66a3fd60f18f1a96fdaea3b",
+     "date": "2026-11-30",
+     "text": "Prototype Rythme 3D en ligne sur /3d/ (l'app ne change pas)",
+     "url": "https://github.com/paullerouxlarre-debug/rythme/commit/6d71d36044d49c8946d32c7b8002258d21f59ce1",
      "source": "github"
     }
    ]
@@ -338,6 +338,14 @@
  },
  "feed": [
   {
+   "date": "2026-11-30",
+   "id": "rythme",
+   "text": "Cerveau : journal du confort iPhone",
+   "url": "https://github.com/paullerouxlarre-debug/rythme/commit/af5830214567cf2b5857605e331a53529d5c3b9b",
+   "source": "github",
+   "more": 17
+  },
+  {
    "date": "2026-11-29",
    "id": "rythme",
    "text": "Cerveau : journal Planning v7",
@@ -470,14 +478,6 @@
    "url": "https://github.com/paullerouxlarre-debug/mes-collections/commit/9939474b75feed0bc0de17a0faa7dda8da809192",
    "source": "github",
    "more": 2
-  },
-  {
-   "date": "2026-11-05",
-   "id": "rythme",
-   "text": "Journal : course isolée",
-   "url": "https://github.com/paullerouxlarre-debug/rythme/commit/aa98420ef4c5af939adf623fde975460237192b7",
-   "source": "github",
-   "more": 5
   },
   {
    "date": "2026-11-04",
